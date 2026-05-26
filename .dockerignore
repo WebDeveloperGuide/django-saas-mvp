@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env.*
+node_modules/
+frontend/.next/
+frontend/out/
+build/
+dist/
+.git/
+.vscode/
+.DS_Store
